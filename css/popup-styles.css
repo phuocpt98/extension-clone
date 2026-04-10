@@ -1,0 +1,193 @@
+/* Popup base styles - dark theme matching DevTools */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 750px;
+  height: 550px;
+  font-family: "Segoe UI", Consolas, monospace;
+  background: #1e1e1e;
+  color: #d4d4d4;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Header with tabs and save button */
+.header {
+  display: flex;
+  align-items: center;
+  background: #252526;
+  border-bottom: 1px solid #3c3c3c;
+  padding: 0 8px;
+  flex-shrink: 0;
+}
+
+.tabs {
+  display: flex;
+  flex: 1;
+}
+
+.tab {
+  padding: 8px 16px;
+  cursor: pointer;
+  color: #888;
+  border-bottom: 2px solid transparent;
+  font-size: 13px;
+  transition: color 0.2s;
+  user-select: none;
+}
+
+.tab:hover {
+  color: #ccc;
+}
+
+.tab.active {
+  color: #fff;
+  border-bottom-color: #007acc;
+}
+
+.tab .count {
+  margin-left: 4px;
+  font-size: 11px;
+  color: #666;
+}
+
+.tab.active .count {
+  color: #007acc;
+}
+
+/* Save button */
+.btn-save {
+  padding: 5px 14px;
+  background: #007acc;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.btn-save:hover {
+  background: #005fa3;
+}
+
+.btn-save:disabled {
+  background: #555;
+  cursor: not-allowed;
+}
+
+/* Content area */
+.content {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.tab-panel {
+  display: none;
+  flex: 1;
+  overflow: hidden;
+  flex-direction: column;
+}
+
+.tab-panel.active {
+  display: flex;
+}
+
+/* File list sidebar for CSS/JS tabs */
+.file-list {
+  background: #252526;
+  border-bottom: 1px solid #3c3c3c;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 6px 8px;
+  flex-shrink: 0;
+  max-height: 60px;
+  overflow-y: auto;
+}
+
+.file-item {
+  padding: 3px 10px;
+  font-size: 11px;
+  cursor: pointer;
+  border-radius: 3px;
+  color: #aaa;
+  background: #2d2d2d;
+  white-space: nowrap;
+}
+
+.file-item:hover {
+  background: #37373d;
+  color: #fff;
+}
+
+.file-item.active {
+  background: #094771;
+  color: #fff;
+}
+
+/* Code viewer */
+.code-viewer {
+  flex: 1;
+  overflow: auto;
+  padding: 8px;
+}
+
+.code-viewer pre {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  tab-size: 2;
+}
+
+.code-viewer code {
+  font-family: Consolas, "Courier New", monospace;
+}
+
+/* Loading & error states */
+.status-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  font-size: 14px;
+  color: #888;
+}
+
+.status-message.error {
+  color: #f44747;
+}
+
+/* Spinner */
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #555;
+  border-top-color: #007acc;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin-right: 8px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Prism overrides for dark theme */
+pre[class*="language-"] {
+  background: transparent !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+code[class*="language-"] {
+  text-shadow: none !important;
+}

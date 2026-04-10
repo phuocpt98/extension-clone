@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "Bash(curl -sL \"https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js\" -o lib/prism.min.js)",
+      "Bash(curl -sL \"https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-css.min.js\" -o lib/prism-css.min.js)",
+      "Bash(curl -sL \"https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js\" -o lib/prism-javascript.min.js)",
+      "Bash(curl -sL \"https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-markup.min.js\" -o lib/prism-markup.min.js)",
+      "Bash(curl -sL \"https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css\" -o lib/prism-tomorrow.min.css)",
+      "Bash(ls /c/Python*/python.exe)",
+      "Read(//c/Users/phuocpt5/AppData/Local/Programs/Python/**)",
+      "Bash(__NEW_LINE_7ca46b90efa8844f__ /c/Users/phuocpt5/AppData/Local/Programs/Python/Python312/python.exe -c \":*)",
+      "WebFetch(domain:cinelove.me)",
+      "Bash(find 'D:/project/demo/extension web' -name gen_sinh_nhat* -o -name app-view*)",
+      "Bash(grep -o src=\"\"[^\"\"]*\"\" 'D:/project/demo/extension web/gen_sinh_nhat_demo_2/index.html')",
+      "Bash(grep -o href=\"\"[^\"\"]*.css\"\" 'D:/project/demo/extension web/gen_sinh_nhat_demo_2/index.html')"
+    ]
+  }
+}

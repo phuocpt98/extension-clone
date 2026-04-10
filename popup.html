@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="lib/prism-tomorrow.min.css">
+  <link rel="stylesheet" href="css/popup-styles.css">
+</head>
+<body>
+  <div class="header">
+    <div class="tabs">
+      <div class="tab active" data-tab="html">HTML <span class="count" id="html-count"></span></div>
+      <div class="tab" data-tab="css">CSS <span class="count" id="css-count"></span></div>
+      <div class="tab" data-tab="js">JS <span class="count" id="js-count"></span></div>
+      <div class="tab" data-tab="assets">Assets <span class="count" id="asset-count"></span></div>
+    </div>
+    <label style="color:#aaa;font-size:11px;margin-right:6px;cursor:pointer;user-select:none">
+      <input type="checkbox" id="chk-clean" checked style="vertical-align:middle"> Clean
+    </label>
+    <button class="btn-save" id="btn-save" disabled>Save ZIP</button>
+    <button class="btn-save" id="btn-save-folder" disabled style="margin-left:4px;background:#0e639c">Save Folder</button>
+  </div>
+
+  <div class="content">
+    <!-- HTML Panel -->
+    <div class="tab-panel active" id="panel-html">
+      <div class="code-viewer" id="viewer-html">
+        <div class="status-message"><div class="spinner"></div> Loading...</div>
+      </div>
+    </div>
+
+    <!-- CSS Panel -->
+    <div class="tab-panel" id="panel-css">
+      <div class="file-list" id="css-files"></div>
+      <div class="code-viewer" id="viewer-css">
+        <div class="status-message">Select a file above</div>
+      </div>
+    </div>
+
+    <!-- JS Panel -->
+    <div class="tab-panel" id="panel-js">
+      <div class="file-list" id="js-files"></div>
+      <div class="code-viewer" id="viewer-js">
+        <div class="status-message">Select a file above</div>
+      </div>
+    </div>
+
+    <!-- Assets Panel -->
+    <div class="tab-panel" id="panel-assets">
+      <div class="code-viewer" id="viewer-assets">
+        <div class="status-message">Loading assets...</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="lib/prism.min.js"></script>
+  <script src="lib/prism-markup.min.js"></script>
+  <script src="lib/prism-css.min.js"></script>
+  <script src="lib/prism-javascript.min.js"></script>
+  <script src="lib/jszip.min.js"></script>
+  <script src="js/zip-save-handler.js"></script>
+  <script src="js/popup-controller.js"></script>
+</body>
+</html>
